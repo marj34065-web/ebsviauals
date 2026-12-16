@@ -1,0 +1,7 @@
+{
+  "hit1": { "sounds": ["soupvisuals:hit1"] },
+  "hit2": { "sounds": ["soupvisuals:hit2"] },
+  "hit3": { "sounds": ["soupvisuals:hit3"] },
+  "hit4": { "sounds": ["soupvisuals:hit4"] },
+  "hit5": { "sounds": ["soupvisuals:hit5"] }
+}

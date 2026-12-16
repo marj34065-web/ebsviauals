@@ -36,6 +36,15 @@ processResources {
     filesMatching("fabric.mod.json") {
         expand "version": inputs.properties.version
     }
+    // Звуки (.ogg) и sounds.json из корня кладём куда надо
+    from('.') {
+        include '*.ogg'
+        into 'assets/soupvisuals/sounds'
+    }
+    from('.') {
+        include 'sounds.json'
+        into 'assets/soupvisuals'
+    }
 }
 
 tasks.withType(JavaCompile).configureEach {
