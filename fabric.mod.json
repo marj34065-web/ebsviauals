@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "soupvisuals",
+  "version": "${version}",
+  "name": "SoupVisuals",
+  "description": "Визуалы и HUD для soup-pvp.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.soupvisuals.SoupVisualsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
